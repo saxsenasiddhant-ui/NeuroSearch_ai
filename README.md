@@ -21,6 +21,24 @@ Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-
 
 ---
 
+## Benchmark
+
+10,000 synthetic clustered vectors (16D), cosine distance, ef=50, 500 queries:
+
+- HNSW: **7.2× faster** than Brute Force
+- Recall@10: **99.7%**
+
+![Benchmark output](screenshots/benchmark.png)
+
+Run it yourself:
+
+```bash
+g++ -std=c++17 -O2 benchmark.cpp -o bench -lws2_32
+./bench
+```
+
+---
+
 ## How It Works
 
 ```
