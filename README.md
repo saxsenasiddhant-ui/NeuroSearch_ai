@@ -28,7 +28,7 @@ Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-
 - HNSW: **7.2× faster** than Brute Force
 - Recall@10: **99.7%**
 
-![Benchmark output](screenshots/benchmark.png)
+![Benchmark output](screenshots/benchmark.png.png)
 
 Run it yourself:
 
